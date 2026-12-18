@@ -90,6 +90,29 @@ graph TD
     CPCB -->|Training Pipeline| LSTM
 ```
 
+## Application Screenshots
+
+### 1. Landing Page
+![Landing Page](screenshots/1_landing.png)
+
+### 2. User Registration
+![Register](screenshots/2_register%20.png)
+
+### 3. User Login
+![Login](screenshots/3_login.png)
+
+### 4. Home Dashboard
+![Home Dashboard](screenshots/4_home.png)
+
+### 5. Route Optimization
+![Route Optimization](screenshots/5_routes.png)
+
+### 6. AQI Dashboard
+![AQI Dashboard](screenshots/06_Dashborad.png)
+
+### 7. Alerts & Notifications
+![Alerts](screenshots/07_Alerts.png)
+
 ---
 
 ## 🔬 Machine Learning Pipeline
@@ -235,28 +258,7 @@ The core predictive engine uses an **LSTM (Long Short-Term Memory)** recurrent n
 ```
 
 
-## Application Screenshots
 
-### 1. Landing Page
-![Landing Page](screenshots/1_landing.png)
-
-### 2. User Registration
-![Register](screenshots/2_register%20.png)
-
-### 3. User Login
-![Login](screenshots/3_login.png)
-
-### 4. Home Dashboard
-![Home Dashboard](screenshots/4_home.png)
-
-### 5. Route Optimization
-![Route Optimization](screenshots/5_routes.png)
-
-### 6. AQI Dashboard
-![AQI Dashboard](screenshots/06_Dashborad.png)
-
-### 7. Alerts & Notifications
-![Alerts](screenshots/07_Alerts.png)
 
 ---
 
